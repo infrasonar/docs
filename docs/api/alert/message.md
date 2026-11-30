@@ -13,7 +13,7 @@ Param               | Description
 Param           | Type      | Required  | Description
 ----------------|-----------|-----------|-------------
 `message`       | string    | Yes       | Message to add _(max 240 characters, default empty)_.
-`userId`        | integer   | No        | Optional User Id. When not given the alert message will be added by the token' user in case of a user token.
+`userId`        | integer   | No        | Optional Id of the user adding the alert message. If omitted or null, defaults to the authenticated user for user tokens, or the assigner remains unset for container tokens.
 
 ### Return codes
 Error code  | Reason

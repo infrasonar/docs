@@ -13,7 +13,7 @@ Param               | Description
 Param              | Type      | Required  | Description
 -------------------|-----------|-----------|-------------
 `userId`           | integer   | Yes       | User Id.
-`assignedByUserId` | integer   | No        | Optional assigned by User Id. When not given the alert will be assigned by the token' user in case of a user token.
+`assignedByUserId` | integer   | No        | Optional Id of the user assigning the alert. If omitted or null, defaults to the authenticated user for user tokens, or the assigner remains unset for container tokens.
 `message`          | string    | No        | Optional message _(max 240 characters, default empty)_.
 
 ### Return codes
