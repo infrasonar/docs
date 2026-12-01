@@ -7,7 +7,7 @@ Query effective conditions.
 ### Path parameters
 Param               | Description
 --------------------|-------------
-`assetId`           | Condition Id.
+`assetId`           | Asset Id.
 
 ### Query parameters
 Param               | Default           | Description
@@ -15,6 +15,8 @@ Param               | Default           | Description
 `fields`            | _all fields_      | Fields to return _(see [Fields](#fields) below for all available fields)_.
 `condition`         | `id`              | Condition fields. The result will include "_condition_" with a _condtion_ object _(see [Condition](#condition) below for all available condition fields)_.
 `activity`          | _none_            | Activity fields. If at least one field is given, the result will include "_activity_" with an array of _activity_ objects _(see [Activity](#activity) below for all available activity fields)_.
+`enabled`           | _none_            | Filter effective conditions by enabled state.
+`status`            | _none_            | Filter effective conditions by status. See [Status Values](#status-values) for details.
 
 ### Fields
 Field               | Return type         | Description
@@ -59,6 +61,7 @@ Condition field     | Return type        | Description
 `ignoreCase`        | boolean/null       | Enables case-insensitive matching for item names. Only applicable when kind is `ItemsMustExist`. Default: `false`.
 `itemsRe`           | string/null        | Regular expression pattern for matching items. Only applicable when kind is `ItemsMustExist`.
 `itemsList`         | array(string)/null | Explicit list of item names to match. Only applicable when kind is `ItemsMustExist`.
+`properties`        | array(object)      | List with property objects. Each property contains a `key` and `value` property.
 
 ### Return codes
 Error code  | Reason
