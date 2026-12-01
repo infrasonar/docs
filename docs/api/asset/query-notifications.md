@@ -21,7 +21,7 @@ Field               | Return type   | Description
 --------------------|---------------|-------------
 `ks`                | string        | Key string of the notification.
 `message`           | string        | Notification message.
-`severity`          | integer       | Notification severity _(value between 0=highest and 2=lowest severity)_.
+`severity`          | integer       | Notification severity _(value between `0`=highest and `2`=lowest severity)_.
 `timestamp`         | integer       | Unix timestamp in seconds when the notification was opened.
 `lastTimestamp`     | integer       | Unix timestamp in seconds of the last hit _(equal to "timestamp" with only a single hit)_.
 `kind`              | string        | `CheckMissing`, `CheckError`, `CheckAged`, `CheckInvalidResult`, `CheckInvalidTimestamp` or `CheckInvalidData`.
@@ -30,8 +30,8 @@ Field               | Return type   | Description
 `assetId`           | integer       | Id of the associated asset.
 `collector`         | string        | Key of the associated collector.
 `check`             | string        | Key of the associated check.
-`closedTimestamp`   | integer/null  | Unix timestamp in seconds when the notification was closed or _null_ if not closed.
-`closedBy`          | integer/null  | Id of the user who closed the notification or _null_ if not closed.
+`closedTimestamp`   | integer/null  | Unix timestamp in seconds when the notification was closed or `null` if not closed.
+`closedBy`          | integer/null  | Id of the user who closed the notification or `null` if not closed.
 
 ### Return codes
 Error code  | Reason
