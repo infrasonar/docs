@@ -22,15 +22,15 @@ Field               | Return type   | Description
 `ks`                | string        | Key string of the alert.
 `status`            | string        | Current lifecycle state of the alert. See [Alert Status Values](#alert-status-values) for details.
 `message`           | string        | Initial message when the alert was opened.
-`severity`          | integer       | Initial severity when the alert was opened _(value between 0=highest and 7=lowest severity)_.
+`severity`          | integer       | Initial severity when the alert was opened _(value between `0`=highest and `7`=lowest severity)_.
 `timestamp`         | integer       | Unix timestamp in seconds when the alert was opened.
 `lastMessage`       | string        | Message of the last hit _(equal to "message" with only a single hit)_.
 `lastSeverity`      | integer       | Severity of the last hit _(equal to "severity" with only a single hit)_.
 `lastTimestamp`     | integer       | Unix timestamp in seconds of the last hit _(equal to "timestamp" with only a single hit)_.
-`ownerId`           | integer/null  | User Id of the owner or _null_ when the alert is not assigned to an owner.
+`ownerId`           | integer/null  | User Id of the owner or `null` when the alert is not assigned to an owner.
 `assetId`           | integer       | Id of the associated asset.
 `item`              | string        | Name of the associated item.
-`closedTimestamp`   | integer/null  | Unix timestamp in seconds when the alert was closed or _null_ if not closed.
+`closedTimestamp`   | integer/null  | Unix timestamp in seconds when the alert was closed or `null` if not closed.
 `solution`          | string/null   | Resolution note provided when an alert is closed. Only populated if the alert has status `Closed` and was marked with a solution; otherwise `null`.
 
 #### Alert Status Values
