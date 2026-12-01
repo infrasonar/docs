@@ -6230,6 +6230,8 @@
       
         
       
+        
+      
     
     
     
@@ -6553,6 +6555,8 @@
   
     
     
+      
+        
       
         
       
@@ -6943,6 +6947,34 @@
     
   
     Query asset alerts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../asset/query-notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query asset notifications
   
 
     
@@ -8006,6 +8038,8 @@
       
         
       
+        
+      
     
     
     
@@ -8461,6 +8495,34 @@
     
   
     Query container labels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../container/query-notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query container notifications
   
 
     
@@ -9242,8 +9304,6 @@
       
         
       
-        
-      
     
     
     
@@ -9270,7 +9330,7 @@
   <span class="md-ellipsis">
     
   
-    Reporting
+    Notification
   
 
     
@@ -9283,6 +9343,133 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_12_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Notification
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../notification/purge/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Purge notification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../notification/query/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query notification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_13" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_13" id="__nav_6_13_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reporting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_13">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9421,10 +9608,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_13" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_14" >
         
           
-          <label class="md-nav__link" for="__nav_6_13" id="__nav_6_13_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6_14" id="__nav_6_14_label" tabindex="">
             
   
   
@@ -9442,8 +9629,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_13_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_13">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_14">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -10059,7 +10246,7 @@
 <h1 id="close-alert">Close alert</h1>
 <p><strong><code>PUT</code> /alert/&lt;alertKs&gt;/close</strong></p>
 <h3 id="description">Description</h3>
-<p>Close an alert. An optional message can be provided. Success <em>(204)</em> is also returned when the alert is already closed .</p>
+<p>Close an alert. An optional message can be provided. Success <em>(204)</em> is also returned when the alert is already closed.</p>
 <h3 id="path-parameters">Path parameters</h3>
 <table>
 <thead>
@@ -10098,6 +10285,12 @@
 <td>No</td>
 <td>Mark as a solution to the problem <em>(requires a message of at least 60 characters unless configured diffrently by the <code>infrasonar_alert_minimum_solution_length</code> container property, default false)</em>.</td>
 </tr>
+<tr>
+<td><code>userId</code></td>
+<td>integer</td>
+<td>No</td>
+<td>Optional Id of the user closing the alert. If omitted or null, defaults to the authenticated user for user tokens, or the assigner remains unset for container tokens.</td>
+</tr>
 </tbody>
 </table>
 <h3 id="return-codes">Return codes</h3>
@@ -10124,6 +10317,10 @@
 <tr>
 <td><code>403</code></td>
 <td>Insufficient permissions <em>(required: <code>API</code>+<code>ALERT_CHANGE</code>)</em>.</td>
+</tr>
+<tr>
+<td><code>404</code></td>
+<td>User <em>(userId)</em> not found.</td>
 </tr>
 </tbody>
 </table>

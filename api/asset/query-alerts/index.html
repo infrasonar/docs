@@ -12,7 +12,7 @@
         <link rel="prev" href="../query-id/">
       
       
-        <link rel="next" href="../query-check-data/">
+        <link rel="next" href="../query-notifications/">
       
       
         
@@ -6230,6 +6230,8 @@
       
         
       
+        
+      
     
     
     
@@ -6555,6 +6557,8 @@
   
     
     
+      
+        
       
         
       
@@ -7066,6 +7070,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../query-notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query asset notifications
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -8017,6 +8049,8 @@
       
         
       
+        
+      
     
     
     
@@ -8472,6 +8506,34 @@
     
   
     Query container labels
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../container/query-notifications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query container notifications
   
 
     
@@ -9253,8 +9315,6 @@
       
         
       
-        
-      
     
     
     
@@ -9281,7 +9341,7 @@
   <span class="md-ellipsis">
     
   
-    Reporting
+    Notification
   
 
     
@@ -9294,6 +9354,133 @@
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_12_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_6_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Notification
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../notification/purge/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Purge notification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../notification/query/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Query notification
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_13" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_13" id="__nav_6_13_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reporting
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_13_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_13">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -9432,10 +9619,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_13" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_14" >
         
           
-          <label class="md-nav__link" for="__nav_6_13" id="__nav_6_13_label" tabindex="">
+          <label class="md-nav__link" for="__nav_6_14" id="__nav_6_14_label" tabindex="">
             
   
   
@@ -9453,8 +9640,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_13_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_6_13">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_14_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_14">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -10145,7 +10332,7 @@
 <tr>
 <td><code>severity</code></td>
 <td>integer</td>
-<td>Initial severity when the alert was opened <em>(value between 0=highest and 7=lowest severity)</em>.</td>
+<td>Initial severity when the alert was opened <em>(value between <code>0</code>=highest and <code>7</code>=lowest severity)</em>.</td>
 </tr>
 <tr>
 <td><code>timestamp</code></td>
@@ -10170,7 +10357,7 @@
 <tr>
 <td><code>ownerId</code></td>
 <td>integer/null</td>
-<td>User Id of the owner or <em>null</em> when the alert is not assigned to an owner.</td>
+<td>User Id of the owner or <code>null</code> when the alert is not assigned to an owner.</td>
 </tr>
 <tr>
 <td><code>conditionId</code></td>
@@ -10280,13 +10467,13 @@
           </a>
         
         
-          <a href="../query-check-data/" class="md-footer__link md-footer__link--next" rel="next">
+          <a href="../query-notifications/" class="md-footer__link md-footer__link--next" rel="next">
             <div class="md-footer__title">
               <div class="md-ellipsis">
                 <span class="md-footer__direction">
                   Next
                 </span>
-                Query check data
+                Query asset notifications
               </div>
             </div>
             <div class="md-footer__button md-icon">
