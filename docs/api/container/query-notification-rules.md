@@ -21,7 +21,7 @@ Field                | Return type       | Description
 `description`        | string            | Rule description.
 `kind`               | string            | Rule kind.
 `user`               | integer/null      | .
-`close`              | number            | .
+`close`              | integer           | .
 `severity`           | integer           | .
 `kinds`              | array(string)     | .
 `rejectKinds`        | array(string)     | .
