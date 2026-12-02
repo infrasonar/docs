@@ -1,4 +1,4 @@
-# Query container properties
+# Query container zones
 **`GET` /container/<containerId\>/zones**
 
 ### Description
