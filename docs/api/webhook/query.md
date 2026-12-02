@@ -1,0 +1,53 @@
+# Query webhook
+**`GET` /container/<containerId\>/webhook/<webhookId\>?fields=...**
+
+### Description
+Query webhook details.
+
+### Path parameters
+Param               | Description
+--------------------|-------------
+`containerId`       | Container Id.
+`webhookId`         | Webhook Id.
+
+### Query parameters
+Param               | Default           | Description
+--------------------|-------------------|-------------
+`fields`            | _all fields_      | Fields to return _(see [Fields](#fields) below for all available fields)_.
+
+### Fields
+Field               | Return type       | Description
+--------------------|-------------------|-------------
+`id`                | integer           | Webhook Id.
+`name`              | string            | Webhook name.
+`description`       | string            | Webhook description.
+`scopes`            | array(string)     | List of scopes. See [Scopes](#scopes) below for all available scopes.
+`ownerId`           | integer           | Container Id where the webhook is created.
+
+### Return codes
+Error code  | Reason
+------------|--------
+`200`       | Success.
+`400`       | Unknown field.
+`401`       | Invalid or missing token.
+`403`       | Insufficient permissions _(required: `API`+`READ`)_.
+`404`       | Webhook not found.
+
+### Example
+Curl request:
+```bash
+curl \
+    -X GET 'https://api.infrasonar.com/container/123/webhook/456' \
+    -H 'Authorization: Bearer XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'
+```
+
+Response:
+```json
+{
+    "id": 456,
+    "name": "Slack alerts",
+    "description": "Messages to alerting channel",
+    "scopes": ["AlertOpen", "AlertClose"],
+    "ownerId": 123
+}
+```

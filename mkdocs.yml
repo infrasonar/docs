@@ -334,6 +334,8 @@ nav:
         - List available kinds: api/reporting/kinds.md
         - Get report: api/reporting/get-report.md
         - Query reporting: api/reporting/query.md
+      - Webhook:
+        - Query: api/webhook/query.md
       - Files:
         - Delete file: api/files/delete-file.md
         - Download file: api/files/download-file.md
