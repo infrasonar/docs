@@ -300,11 +300,13 @@ nav:
         - Query container collectors: api/container/query-collectors.md
         - Query container invites: api/container/query-invites.md
         - Query container labels: api/container/query-labels.md
+        - Query container notification rules: api/container/query-notification-rules.md
         - Query container notifications: api/container/query-notifications.md
         - Query container merge queue: api/container/query-merge-queue.md
         - Query container move queue: api/container/query-move-queue.md
         - Query container permissions: api/container/query-permissions.md
         - Query container properties: api/container/query-properties.md
+        - Query container rules: api/container/query-rules.md
         - Query container users: api/container/query-users.md
         - Query container webhooks: api/container/query-webhooks.md
         - Query container zones: api/container/query-zones.md
