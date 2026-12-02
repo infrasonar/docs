@@ -24,6 +24,14 @@ Field               | Return type       | Description
 `scopes`            | array(string)     | List of scopes. See [Scopes](#scopes) below for all available scopes.
 `ownerId`           | integer           | Container Id where the webhook is created.
 
+### Scopes
+Scope               | Description
+--------------------|-------------
+`AlertOpen`         |
+`AlertClose`        |
+`NotificationOpen`  |
+`NotificationClose` |
+
 ### Return codes
 Error code  | Reason
 ------------|--------
