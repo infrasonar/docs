@@ -16,7 +16,7 @@ _none_
 ### Body
 Param       | Type      | Required  | Description
 ------------|-----------|-----------|-------------
-`config`    | Object    | Depends   | Configuration of the collector.
+`config`    | object    | Depends   | Configuration of the collector.
 
 _A body might be required for some collectors. For most collectors the `config` field is optional._
 
