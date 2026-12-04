@@ -14,8 +14,8 @@ Param               | Description
 Param           | Type      | Required  | Description
 ----------------|-----------|-----------|-------------
 `message`       | string    | No        | Optional message _(max 2000 characters, default empty)_.
-`isSolution`    | boolean   | No        | Mark as a solution to the problem _(requires a message of at least 60 characters unless configured diffrently by the `infrasonar_alert_minimum_solution_length` container property, default false)_.
-`userId`        | integer   | No        | Optional Id of the user closing the alert. If omitted or null, defaults to the authenticated user for user tokens, or the assigner remains unset for container tokens.
+`isSolution`    | boolean   | No        | Mark as a solution to the problem _(requires a message of at least 60 characters unless configured diffrently by the `infrasonar_alert_minimum_solution_length` container property, default `false`)_.
+`userId`        | integer   | No        | Optional Id of the user closing the alert. If omitted or `null`, defaults to the authenticated user for user tokens, or the assigner remains unset for container tokens.
 
 ### Return codes
 Error code  | Reason

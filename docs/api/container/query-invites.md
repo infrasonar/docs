@@ -19,7 +19,7 @@ Param       | Default       | Description
 Field               | Return type       | Description
 --------------------|-------------------|-------------
 `email`             | string            | Email for the user.
-`member`            | boolean           | `True` when the user is markered as a member. Alerts can only be assigned to members of the container.
+`member`            | boolean           | `true` when the user is markered as a member. Alerts can only be assigned to members of the container.
 `permissions`       | array(string)     | List with the user permissions (see: [authentication flags](../add-user#authentication-flags) for a complete list).
 
 ### Return codes
