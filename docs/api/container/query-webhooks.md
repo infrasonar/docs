@@ -20,16 +20,17 @@ Field               | Return type       | Description
 `id`                | integer           | Webhook Id.
 `name`              | string            | Webhook name.
 `description`       | string            | Webhook description.
-`scopes`            | array(string)     | List of scopes. See [Scopes](#scopes) below for all available scopes.
+`scopes`            | array(string)     | List of scopes defining which rules can use this webhook. See [Scopes](#scopes) below for all available scopes.
+`isCascading`       | boolean           | When `true` the webhook is available in child containers.
 `ownerId`           | integer           | Container Id where the webhook is created.
 
 ### Scopes
 Scope               | Description
 --------------------|-------------
-`AlertOpen`         |
-`AlertClose`        |
-`NotificationOpen`  |
-`NotificationClose` |
+`AlertOpen`         | Webhook can be used by rules triggered when a new alert is opened.
+`AlertClose`        | Webhook can be used by rules triggered when an alert is closed or resolved.
+`NotificationOpen`  | Webhook can be used by rules triggered when a new notification is opened or dispatched.
+`NotificationClose` | Webhook can be used by rules triggered when a notification is closed or dismissed.
 
 ### Return codes
 Error code  | Reason

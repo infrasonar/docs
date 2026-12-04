@@ -22,8 +22,8 @@ Field               | Return type       | Description
 `name`              | string            | Agentcore name.
 `zone`              | integer           | Agentcore zone Id.
 `version`           | string/null       | Agentcore version. _(null if not connected)_
-`connected`         | boolean           | True if the agentcore is connected.
-`rappConnected`     | boolean           | True if RAPP (remote appliance) is connected.
+`connected`         | boolean           | `true` if the agentcore is connected.
+`rappConnected`     | boolean           | `true` if RAPP (remote appliance) is connected.
 
 ### Probes
 Probe field         | Return type   | Description

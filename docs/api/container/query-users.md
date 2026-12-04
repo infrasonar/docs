@@ -26,9 +26,9 @@ Field               | Return type       | Description
 `name`              | string            | Name for the user.
 `email`             | string/null       | Email for the user or `null` when not visible for the user.
 `authProvider`      | string            | Authentication provider for the user. One of `Google`, `Microsoft` or `Password`.
-`inherit`           | boolean           | `True` when the user is inherited from another container, `False` if the user is added to the container.
-`member`            | boolean           | `True` when the user is markered as a member. Alerts can only be assigned to members of the container.
-`mute`              | boolean           | `True` when the user is muted, `False` if the user is active.
+`inherit`           | boolean           | `true` when the user is inherited from another container, `false` if the user is added to the container.
+`member`            | boolean           | `true` when the user is markered as a member. Alerts can only be assigned to members of the container.
+`mute`              | boolean           | `true` when the user is muted, `false` if the user is active.
 `permissions`       | array(string)     | List with the user permissions (see: [authentication flags](../add-user#authentication-flags) for a complete list).
 
 ### Return codes
