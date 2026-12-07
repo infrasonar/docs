@@ -306,6 +306,7 @@ nav:
         - Query container permissions: api/container/query-permissions.md
         - Query container properties: api/container/query-properties.md
         - Query container users: api/container/query-users.md
+        - Query container webhooks: api/container/query-webhooks.md
         - Query container zones: api/container/query-zones.md
         - Query container: api/container/query.md
         - Remove container: api/container/remove-container.md
@@ -333,6 +334,8 @@ nav:
         - List available kinds: api/reporting/kinds.md
         - Get report: api/reporting/get-report.md
         - Query reporting: api/reporting/query.md
+      - Webhook:
+        - Query: api/webhook/query.md
       - Files:
         - Delete file: api/files/delete-file.md
         - Download file: api/files/download-file.md

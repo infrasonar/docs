@@ -37,7 +37,7 @@ Status         | Description
 Action field        | Return type   | Description
 --------------------|---------------|-------------
 `item`              | string        | Item name.
-`ticks`             | integer       |
+`ticks`             | integer       | Ticks tracks how many consecutive times the condition has been met. Some conditions only trigger an alert once a specific tick threshold is reached. Once an alert is open, the tick count does not reset until the alert is closed.
 `alertKs`           | string/null   | Alert key string _ks_.
 
 ### Condition
