@@ -20,17 +20,17 @@ Field                | Return type       | Description
 `id`                 | integer           | Rule Id.
 `description`        | string            | Rule description.
 `kind`               | string            | Rule kind.
-`user`               | integer/null      | .
-`close`              | integer           | .
-`severity`           | integer           | .
-`kinds`              | array(string)     | .
-`rejectKinds`        | array(string)     | .
-`identifiers`        | array(integer)    | .
-`rejectIdentifiers`  | array(integer)    | .
+`user`               | integer/null      | Rule User Id.
+`close`              | string            | One of `Disabled`, `Enabled` or `AutoCloseOnly`.
+`severity`           | integer           | Rule severity.
+`kinds`              | array(string)     | List of notification kinds.
+`rejectKinds`        | boolean           | `true` if notification kinds list should be excluded.
+`identifiers`        | array(integer)    | List of identifiers.
+`rejectIdentifiers`  | boolean           | `true` if identifiers list should be excluded.
 `muteInMaintenance`  | boolean           | .
 `disabled`           | boolean           | .
-`onOpen`             | integer/null      | .
-`onClose`            | integer/null      | .
+`onOpen`             | integer/null      | On open Webhook Id.
+`onClose`            | integer/null      | On close Webhook Id.
 `enabledInContainer` | boolean           | .
 `ownerId`            | integer           | Container Id where the rule is created.
 
@@ -47,7 +47,7 @@ Error code  | Reason
 Curl request:
 ```bash
 curl \
-    -X GET 'https://api.infrasonar.com/container/123/notification-rules?fields=id,description,severity,ownerId' \
+    -X GET 'https://api.infrasonar.com/container/123/notification-rules?fields=id,kind,description,severity,ownerId' \
     -H 'Authorization: Bearer XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX'
 ```
 
@@ -56,6 +56,7 @@ Response:
 [
     {
         "id": 456,
+        "kind": "Email",
         "description": "A rule for some specific notifications.",
         "severity": 2,
         "ownerId": 123
