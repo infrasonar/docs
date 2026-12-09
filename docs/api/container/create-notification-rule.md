@@ -23,8 +23,9 @@ Param                | Type              | Required  | Description
 `rejectKinds`        | boolean           | No        | `true` if notification kinds list should be excluded.
 `identifiers`        | array(integer)    | No        | List of identifier Ids.
 `rejectIdentifiers`  | boolean           | No        | `true` if identifiers list should be excluded.
-`onOpen`             | integer/null      | No        | On open Webhook Id.
-`onClose`            | integer/null      | No        | On close Webhook Id.
+`onOpen`             | integer/null      | No        | On open Webhook Id. Only applicable when kind is `Webhook`.
+`onClose`            | integer/null      | No        | On close Webhook Id. Only applicable when kind is `Webhook`.
+`userId`             | integer/null      | Depends   | Rule User Id. Only applicable when kind is `App`, `Email`, `SMS`, `VoiceCall` or `WhatsApp`.
 
 ### Return codes
 Error code  | Reason
