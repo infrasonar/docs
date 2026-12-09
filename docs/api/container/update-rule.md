@@ -1,5 +1,5 @@
 # Update rule
-**`POST` /container/<containerId\>/rule/<ruleId\>**
+**`PUT` /container/<containerId\>/rule/<ruleId\>**
 
 ### Description
 Update a new rule.

@@ -1,5 +1,5 @@
 # Update notification rule
-**`POST` /container/<containerId\>/notification-rule/<notificationRuleId\>**
+**`PUT` /container/<containerId\>/notification-rule/<notificationRuleId\>**
 
 ### Description
 Create a new notification rule.
