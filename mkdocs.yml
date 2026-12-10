@@ -275,6 +275,10 @@ nav:
         - Assign alert: api/alert/assign.md
         - Close alert: api/alert/close.md
         - Query alert: api/alert/query.md
+      - Alert rule:
+        - Query alert rule: api/rule/query.md
+        - Update alert rule: api/rule/update-rule.md
+        - Remove alert rule: api/rule/remove-rule.md
       - Collector:
         - List available metric formats: api/collector/metric-formats.md
         - Query: api/collector/query.md
@@ -286,9 +290,11 @@ nav:
         - Query condition: api/condition/query.md
       - Container:
         - Add user: api/container/add-user.md
+        - Create alert rule: api/container/create-rule.md
         - Create asset: api/container/create-asset.md
         - Create container: api/container/create-container.md
         - Create label: api/container/create-label.md
+        - Create notification rule: api/container/create-notification-rule.md
         - Create invite: api/container/create-invite.md
         - List available timezones: api/container/timezones.md
         - Purge notifications: api/container/purge-notifications.md
@@ -296,6 +302,7 @@ nav:
         - Query container Id: api/container/query-id.md
         - Query container agentcores: api/container/query-agentcores.md
         - Query container alerts: api/container/query-alerts.md
+        - Query container alert rules: api/container/query-rules.md
         - Query container assets: api/container/query-assets.md
         - Query container collectors: api/container/query-collectors.md
         - Query container invites: api/container/query-invites.md
@@ -306,7 +313,6 @@ nav:
         - Query container move queue: api/container/query-move-queue.md
         - Query container permissions: api/container/query-permissions.md
         - Query container properties: api/container/query-properties.md
-        - Query container rules: api/container/query-rules.md
         - Query container users: api/container/query-users.md
         - Query container webhooks: api/container/query-webhooks.md
         - Query container zones: api/container/query-zones.md
@@ -316,10 +322,12 @@ nav:
         - Remove property: api/container/remove-property.md
         - Remove user: api/container/remove-user.md
         - Remove zone: api/container/remove-zone.md
+        - Set alert rule enabled: api/container/set-rule-enabled.md
         - Set collector display: api/container/set-collector-display.md
         - Set container name: api/container/set-container-name.md
         - Set container mode: api/container/set-mode.md
         - Set container timezone: api/container/set-container-timezone.md
+        - Set notification rule enabled: api/container/set-notification-rule-enabled.md
         - Set property: api/container/set-property.md
         - Update user permissions: api/container/update-user.md
         - Upsert zone: api/container/upsert-zone.md
@@ -332,6 +340,10 @@ nav:
       - Notification:
         - Purge notification: api/notification/purge.md
         - Query notification: api/notification/query.md
+      - Notification rule:
+        - Query notification rule: api/notificationrule/query.md
+        - Update notification rule: api/notificationrule/update-notification-rule.md
+        - Remove notification rule: api/notificationrule/remove-notification-rule.md
       - Reporting:
         - List available kinds: api/reporting/kinds.md
         - Get report: api/reporting/get-report.md

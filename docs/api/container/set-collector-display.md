@@ -16,7 +16,7 @@ _none_
 ### Body
 Param       | Type      | Required  | Description
 ------------|-----------|-----------|-------------
-`display`   | boolean   | Yes       | When `true`, the collector visible on this container.
+`display`   | boolean   | Yes       | When `true`, the collector is visible on this container.
 
 ### Return codes
 Error code  | Reason

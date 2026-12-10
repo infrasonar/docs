@@ -22,6 +22,7 @@ Param               | Default           | Description
 Field               | Return type         | Description
 --------------------|---------------------|-------------
 `enabled`           | boolean             | Effective enabled state. `true` only when enabled for both the container and the asset; otherwise `false`.
+`rules`             | array(integer)      | List Rule Ids enabled for the condition on this asset.
 `status`            | string              | Current evaluation state of the condition on this asset. See [Status Values](#status-values) for details.
 
 #### Status Values

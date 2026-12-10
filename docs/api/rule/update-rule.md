@@ -1,14 +1,13 @@
 # Update rule
-**`PUT` /container/<containerId\>/rule/<ruleId\>**
+**`PUT` /rule/<ruleId\>**
 
 ### Description
-Update a new rule.
+Update a rule.
 
 ### Path parameters
-Param               | Description
---------------------|-------------
-`containerId`       | Container Id.
-`ruleId`            | Rule Id.
+Param                | Description
+---------------------|-------------
+`ruleId`             | Rule Id.
 
 ### Query parameters
 _none_
@@ -33,13 +32,13 @@ Error code  | Reason
 `400`       | Invalid body.
 `401`       | Invalid or missing token.
 `403`       | Insufficient permissions _(required: `API`+`RULE_MANAGEMENT`)_.
-`404`       | Container not found.
+`404`       | Rule not found.
 
 ### Example
 Curl request:
 ```bash
 curl \
-    -X POST 'https://api.infrasonar.com/container/123/rule/456' \
+    -X PUT 'https://api.infrasonar.com/rule/456' \
     -H 'Authorization: Bearer XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' \
     -H 'Content-Type: application/json' \
     --data-raw '{

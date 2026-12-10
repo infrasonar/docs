@@ -1,13 +1,13 @@
 # Update notification rule
-**`PUT` /container/<containerId\>/notification-rule/<notificationRuleId\>**
+**`PUT` /notification-rule/<notificationRuleId\>**
 
 ### Description
-Create a new notification rule.
+Update a notification rule.
 
 ### Path parameters
-Param               | Description
---------------------|-------------
-`containerId`       | Container Id.
+Param                | Description
+---------------------|-------------
+`notificationRuleId` | Notification rule Id.
 
 ### Query parameters
 _none_
@@ -32,13 +32,13 @@ Error code  | Reason
 `400`       | Invalid body.
 `401`       | Invalid or missing token.
 `403`       | Insufficient permissions _(required: `API`+`RULE_MANAGEMENT`)_.
-`404`       | Container not found.
+`404`       | Notification rule not found.
 
 ### Example
 Curl request:
 ```bash
 curl \
-    -X POST 'https://api.infrasonar.com/container/123/notification-rule/456' \
+    -X PUT 'https://api.infrasonar.com/notification-rule/456' \
     -H 'Authorization: Bearer XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' \
     -H 'Content-Type: application/json' \
     --data-raw '{
