@@ -27,9 +27,10 @@ Field                | Return type       | Description
 `excludeLabel`       | integer/null      | Exclude Label Id.
 `conditions`         | array(integer)    | List of Condition Ids.
 `rejectConditions`   | boolean           | `true` if conditions list should be excluded.
-`disabled`           | boolean           | .
 `onOpen`             | integer/null      | On open Webhook Id.
 `onClose`            | integer/null      | On close Webhook Id.
+`active`             | boolean           | .
+`enabled`            | boolean           | .
 `enabledInContainer` | boolean           | .
 `ownerId`            | integer           | Container Id where the rule is created.
 

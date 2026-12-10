@@ -28,10 +28,9 @@ Field                | Return type       | Description
 `identifiers`        | array(integer)    | List of identifiers.
 `rejectIdentifiers`  | boolean           | `true` if identifiers list should be excluded.
 `muteInMaintenance`  | boolean           | .
-`disabled`           | boolean           | .
 `onOpen`             | integer/null      | On open Webhook Id.
 `onClose`            | integer/null      | On close Webhook Id.
-`enabledInContainer` | boolean           | .
+`enabled`            | boolean           | .
 `ownerId`            | integer           | Container Id where the rule is created.
 
 ### Return codes
