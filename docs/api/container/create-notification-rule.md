@@ -20,9 +20,9 @@ Param                | Type              | Required  | Description
 `description`        | string            | No        | Notification rule description.
 `close`              | string            | No        | One of `Disabled`, `Enabled` or `AutoCloseOnly`. Defaults to `AutoCloseOnly`.
 `kinds`              | array(string)     | No        | List of notification kinds.
-`rejectKinds`        | boolean           | No        | `true` if notification kinds list should be excluded.
+`rejectKinds`        | boolean           | No        | `true` if notification kinds list should be excluded. Defaults to `true`.
 `identifiers`        | array(integer)    | No        | List of identifier Ids.
-`rejectIdentifiers`  | boolean           | No        | `true` if identifiers list should be excluded.
+`rejectIdentifiers`  | boolean           | No        | `true` if identifiers list should be excluded. Defaults to `true`.
 `onOpen`             | integer/null      | No        | On open Webhook Id. Only applicable when kind is `Webhook`.
 `onClose`            | integer/null      | No        | On close Webhook Id. Only applicable when kind is `Webhook`.
 `userId`             | integer/null      | Depends   | Rule User Id. Only applicable when kind is `App`, `Email`, `SMS`, `VoiceCall` or `WhatsApp`.

@@ -17,7 +17,7 @@ Param                | Type              | Required  | Description
 ---------------------|-------------------|-----------|-------------
 `severity`           | integer           | No        | Notification rule severity.
 `description`        | string            | No        | Notification rule description.
-`close`              | string            | No        | One of `Disabled`, `Enabled` or `AutoCloseOnly`. Defaults to `AutoCloseOnly`.
+`close`              | string            | No        | One of `Disabled`, `Enabled` or `AutoCloseOnly`.
 `kinds`              | array(string)     | No        | List of notification kinds.
 `rejectKinds`        | boolean           | No        | `true` if notification kinds list should be excluded.
 `identifiers`        | array(integer)    | No        | List of identifier Ids.

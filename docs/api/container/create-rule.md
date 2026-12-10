@@ -22,7 +22,7 @@ Param                | Type              | Required  | Description
 `label`              | integer/null      | No        | Label Id.
 `excludeLabel`       | integer/null      | No        | Exclude Label Id.
 `conditions`         | array(integer)    | No        | List of Condition Ids.
-`rejectConditions`   | boolean           | No        | `true` if conditions list should be excluded.
+`rejectConditions`   | boolean           | No        | `true` if conditions list should be excluded. Defaults to `true`.
 `onOpen`             | integer/null      | No        | On open Webhook Id. Only applicable when kind is `Webhook`.
 `onClose`            | integer/null      | No        | On close Webhook Id. Only applicable when kind is `Webhook`.
 `userId`             | integer/null      | Depends   | Rule User Id. Only applicable when kind is `App`, `Email`, `SMS`, `VoiceCall` or `WhatsApp`.

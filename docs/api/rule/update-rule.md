@@ -17,7 +17,7 @@ Param                | Type              | Required  | Description
 ---------------------|-------------------|-----------|-------------
 `severity`           | integer           | No        | Rule severity.
 `description`        | string            | No        | Rule description.
-`close`              | string            | No        | One of `Disabled`, `Enabled` or `AutoCloseOnly`. Defaults to `AutoCloseOnly`.
+`close`              | string            | No        | One of `Disabled`, `Enabled` or `AutoCloseOnly`.
 `label`              | integer/null      | No        | Label Id.
 `excludeLabel`       | integer/null      | No        | Exclude Label Id.
 `conditions`         | array(integer)    | No        | List of Condition Ids.
